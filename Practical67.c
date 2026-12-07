@@ -1,6 +1,4 @@
-
-/*
-Question 33 - Opposite Signs and XOR Swap
+/*Opposite Signs and XOR Swap
 
 Problem Statement:
 Read two integers a and b and check whether they
